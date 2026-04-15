@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JMD Homes | Properties in Bihar</title>
+    <meta
+      name="description"
+      content="JMD Homes - Browse flats, villas, plots and commercial properties in Bihar with advanced filters for location, budget and BHK."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <header class="navbar">
+      <div class="container nav-inner">
+        <div class="logo">JMD<span>Homes</span></div>
+        <nav class="nav-links">
+          <a href="index.html#home">Home</a>
+          <a href="properties.html">Properties</a>
+          <a href="index.html#about">About</a>
+          <a href="index.html#contact">Contact</a>
+        </nav>
+        <button class="btn btn-outline nav-cta">Call Now</button>
+        <button class="nav-toggle" aria-label="Toggle navigation">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Property Search Page -->
+    <main class="section section-alt">
+      <div class="container property-search-grid">
+        <div class="search-filters">
+          <h2>Search Properties in Bihar</h2>
+          <p class="search-subtitle">
+            Location, budget aur BHK ke hisaab se flats, plots, villas aur
+            commercial options filter karke dekhein.
+          </p>
+          <form id="search-form" class="search-form">
+            <div class="form-group">
+              <label for="search-location">Location (City / Area)</label>
+              <select id="search-location" name="location">
+                <option value="any">Any</option>
+                <option value="patna">Patna</option>
+                <option value="gaya">Gaya</option>
+                <option value="muzaffarpur">Muzaffarpur</option>
+                <option value="bhagalpur">Bhagalpur</option>
+                <option value="other">Other Bihar</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="search-type">Property Type</label>
+              <select id="search-type" name="type">
+                <option value="any">Any</option>
+                <option value="apartment">Apartment</option>
+                <option value="villa">Villa</option>
+                <option value="plot">Plot</option>
+                <option value="commercial">Commercial</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="search-bhk">BHK</label>
+              <select id="search-bhk" name="bhk">
+                <option value="any">Any</option>
+                <option value="1">1 BHK</option>
+                <option value="2">2 BHK</option>
+                <option value="3">3 BHK</option>
+                <option value="4plus">4 BHK+</option>
+              </select>
+            </div>
+            <div class="form-row search-budget-row">
+              <div class="form-group">
+                <label for="search-min">Min Budget (₹)</label>
+                <input
+                  type="number"
+                  id="search-min"
+                  name="min"
+                  placeholder="e.g. 2000000"
+                  min="0"
+                  step="500000"
+                />
+              </div>
+              <div class="form-group">
+                <label for="search-max">Max Budget (₹)</label>
+                <input
+                  type="number"
+                  id="search-max"
+                  name="max"
+                  placeholder="e.g. 8000000"
+                  min="0"
+                  step="500000"
+                />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="search-status">Availability</label>
+              <select id="search-status" name="status">
+                <option value="any">Any</option>
+                <option value="ready">Ready to Move</option>
+                <option value="under-construction">Under Construction</option>
+              </select>
+            </div>
+            <button type="submit" class="btn btn-full">Show Results</button>
+          </form>
+        </div>
+
+        <div class="search-results">
+          <div class="section-header search-header">
+            <h2>Available Listings</h2>
+            <p>JMD Homes ke verified projects Bihar ke different locations me.</p>
+          </div>
+          <div class="property-grid search-grid" id="search-grid">
+            <!-- All properties for search -->
+            <article
+              class="property-card search-card"
+              data-location="patna"
+              data-type="apartment"
+              data-bhk="2"
+              data-price="5600000"
+              data-status="ready"
+            >
+              <div class="property-image">
+                <img
+                  src="https://images.pexels.com/photos/259558/pexels-photo-259558.jpeg?auto=compress&cs=tinysrgb&w=1200"
+                  alt="2 BHK apartment in Boring Road Patna"
+                />
+                <span class="property-badge">Ready to Move</span>
+              </div>
+              <div class="property-body">
+                <h3>2 BHK Family Apartment</h3>
+                <p class="property-location">Boring Road, Patna, Bihar</p>
+                <p class="property-price">₹56 Lakh</p>
+                <ul class="property-meta">
+                  <li>2 Bed</li>
+                  <li>2 Bath</li>
+                  <li>900 sq.ft</li>
+                </ul>
+                <button class="btn-small property-enquire">
+                  Enquire Now
+                </button>
+              </div>
+            </article>
+
+            <article
+              class="property-card search-card"
+              data-location="patna"
+              data-type="villa"
+              data-bhk="4"
+              data-price="13500000"
+              data-status="ready"
+            >
+              <div class="property-image">
+                <img
+                  src="https://images.pexels.com/photos/259588/pexels-photo-259588.jpeg?auto=compress&cs=tinysrgb&w=1200"
+                  alt="Luxury villa in Patna Bihar"
+                />
+                <span class="property-badge badge-premium">Premium</span>
+              </div>
+              <div class="property-body">
+                <h3>4 BHK Luxury Villa</h3>
+                <p class="property-location">Gola Road, Patna, Bihar</p>
+                <p class="property-price">₹1.35 Cr</p>
+                <ul class="property-meta">
+                  <li>4 Bed</li>
+                  <li>4 Bath</li>
+                  <li>2800 sq.ft</li>
+                </ul>
+                <button class="btn-small property-enquire">
+                  Enquire Now
+                </button>
+              </div>
+            </article>
+
+            <article
+              class="property-card search-card"
+              data-location="patna"
+              data-type="plot"
+              data-bhk="0"
+              data-price="3500000"
+              data-status="ready"
+            >
+              <div class="property-image">
+                <img
+                  src="https://images.pexels.com/photos/1643383/pexels-photo-1643383.jpeg?auto=compress&cs=tinysrgb&w=1200"
+                  alt="Residential plot in Danapur Patna"
+                />
+                <span class="property-badge">New Launch</span>
+              </div>
+              <div class="property-body">
+                <h3>Residential Plot</h3>
+                <p class="property-location">Danapur, Patna, Bihar</p>
+                <p class="property-price">₹35 Lakh</p>
+                <ul class="property-meta">
+                  <li>1500 sq.ft</li>
+                  <li>R-zone</li>
+                  <li>Gated Community</li>
+                </ul>
+                <button class="btn-small property-enquire">
+                  Enquire Now
+                </button>
+              </div>
+            </article>
+
+            <article
+              class="property-card search-card"
+              data-location="patna"
+              data-type="apartment"
+              data-bhk="3"
+              data-price="9200000"
+              data-status="ready"
+            >
+              <div class="property-image">
+                <img
+                  src="https://images.pexels.com/photos/323780/pexels-photo-323780.jpeg?auto=compress&cs=tinysrgb&w=1200"
+                  alt="High rise apartment in Patna Bihar"
+                />
+                <span class="property-badge">Ready to Move</span>
+              </div>
+              <div class="property-body">
+                <h3>3 BHK Skyline Apartment</h3>
+                <p class="property-location">Fraser Road, Patna, Bihar</p>
+                <p class="property-price">₹92 Lakh</p>
+                <ul class="property-meta">
+                  <li>3 Bed</li>
+                  <li>3 Bath</li>
+                  <li>1450 sq.ft</li>
+                </ul>
+                <button class="btn-small property-enquire">
+                  Enquire Now
+                </button>
+              </div>
+            </article>
+
+            <article
+              class="property-card search-card"
+              data-location="gaya"
+              data-type="apartment"
+              data-bhk="2"
+              data-price="4200000"
+              data-status="under-construction"
+            >
+              <div class="property-image">
+                <img
+                  src="https://images.pexels.com/photos/259580/pexels-photo-259580.jpeg?auto=compress&cs=tinysrgb&w=1200"
+                  alt="Apartment in Gaya Bihar"
+                />
+                <span class="property-badge">Under Construction</span>
+              </div>
+              <div class="property-body">
+                <h3>2 BHK Smart Apartment</h3>
+                <p class="property-location">Dobhi Road, Gaya, Bihar</p>
+                <p class="property-price">₹42 Lakh</p>
+                <ul class="property-meta">
+                  <li>2 Bed</li>
+                  <li>2 Bath</li>
+                  <li>850 sq.ft</li>
+                </ul>
+                <button class="btn-small property-enquire">
+                  Enquire Now
+                </button>
+              </div>
+            </article>
+
+            <article
+              class="property-card search-card"
+              data-location="muzaffarpur"
+              data-type="apartment"
+              data-bhk="3"
+              data-price="6500000"
+              data-status="ready"
+            >
+              <div class="property-image">
+                <img
+                  src="https://images.pexels.com/photos/439391/pexels-photo-439391.jpeg?auto=compress&cs=tinysrgb&w=1200"
+                  alt="Apartment in Muzaffarpur Bihar"
+                />
+                <span class="property-badge">Ready to Move</span>
+              </div>
+              <div class="property-body">
+                <h3>3 BHK Corner Apartment</h3>
+                <p class="property-location">
+                  Mithanpura, Muzaffarpur, Bihar
+                </p>
+                <p class="property-price">₹65 Lakh</p>
+                <ul class="property-meta">
+                  <li>3 Bed</li>
+                  <li>3 Bath</li>
+                  <li>1300 sq.ft</li>
+                </ul>
+                <button class="btn-small property-enquire">
+                  Enquire Now
+                </button>
+              </div>
+            </article>
+
+            <article
+              class="property-card search-card"
+              data-location="bhagalpur"
+              data-type="plot"
+              data-bhk="0"
+              data-price="2800000"
+              data-status="ready"
+            >
+              <div class="property-image">
+                <img
+                  src="https://images.pexels.com/photos/1643383/pexels-photo-1643383.jpeg?auto=compress&cs=tinysrgb&w=1200"
+                  alt="Plot in Bhagalpur Bihar"
+                />
+                <span class="property-badge">Investment Pick</span>
+              </div>
+              <div class="property-body">
+                <h3>Residential Plot</h3>
+                <p class="property-location">Sabour, Bhagalpur, Bihar</p>
+                <p class="property-price">₹28 Lakh</p>
+                <ul class="property-meta">
+                  <li>1200 sq.ft</li>
+                  <li>On main road</li>
+                  <li>Freehold</li>
+                </ul>
+                <button class="btn-small property-enquire">
+                  Enquire Now
+                </button>
+              </div>
+            </article>
+
+            <article
+              class="property-card search-card"
+              data-location="other"
+              data-type="commercial"
+              data-bhk="0"
+              data-price="15000000"
+              data-status="ready"
+            >
+              <div class="property-image">
+                <img
+                  src="https://images.pexels.com/photos/323705/pexels-photo-323705.jpeg?auto=compress&cs=tinysrgb&w=1200"
+                  alt="Commercial space in Bihar"
+                />
+                <span class="property-badge badge-premium">Commercial</span>
+              </div>
+              <div class="property-body">
+                <h3>Showroom / Commercial Space</h3>
+                <p class="property-location">NH-30, Near Patna Bypass, Bihar</p>
+                <p class="property-price">₹1.5 Cr</p>
+                <ul class="property-meta">
+                  <li>2000 sq.ft</li>
+                  <li>Road Facing</li>
+                  <li>Parking Available</li>
+                </ul>
+                <button class="btn-small property-enquire">
+                  Enquire Now
+                </button>
+              </div>
+            </article>
+          </div>
+          <p class="no-results" id="no-results" hidden>
+            Aapke filter ke hisaab se koi exact property nahi mili. Filters thoda
+            relax karke dubara try karein.
+          </p>
+        </div>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container footer-inner">
+        <p>© <span id="year"></span> JMD Homes. All rights reserved.</p>
+        <p>Designed with care for your dream home.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+

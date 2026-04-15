@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JMD Homes</title>
+    <meta
+      name="description"
+      content="JMD Homes - Premium homes, flats and commercial properties for sale and rent."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <header class="navbar">
+      <div class="container nav-inner">
+        <div class="logo">JMD<span>Homes</span></div>
+        <nav class="nav-links">
+          <a href="#home">Home</a>
+          <a href="properties.html">Properties</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <button class="btn btn-outline nav-cta">Call Now</button>
+        <button class="nav-toggle" aria-label="Toggle navigation">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="container hero-inner">
+        <div class="hero-content">
+          <p class="hero-kicker">Premium Real Estate Services</p>
+          <h1>Apka Sapno Ka Ghar, JMD Homes Ke Saath</h1>
+          <p class="hero-subtitle">
+            JMD Homes ke saath sahi property choose karein – flats, villas
+            aur plots top locations me, transparent deals ke saath.
+          </p>
+          <div class="hero-actions">
+            <a class="btn" href="properties.html">View Properties</a>
+            <button class="btn btn-outline" id="cta-contact">
+              Get a Call Back
+            </button>
+          </div>
+          <div class="hero-stats">
+            <div>
+              <h3>250+</h3>
+              <p>Happy Families</p>
+            </div>
+            <div>
+              <h3>50+</h3>
+              <p>Premium Projects</p>
+            </div>
+            <div>
+              <h3>10+ yrs</h3>
+              <p>Experience</p>
+            </div>
+          </div>
+        </div>
+        <div class="hero-card">
+          <div class="hero-card-tag">Featured Property</div>
+          <img
+            src="https://images.pexels.com/photos/439391/pexels-photo-439391.jpeg?auto=compress&cs=tinysrgb&w=1200"
+            alt="Premium apartment"
+          />
+          <div class="hero-card-body">
+            <h3>3 BHK Luxury Apartment</h3>
+            <p class="hero-card-location">Baner, Pune</p>
+            <p class="hero-card-price">₹98 Lakh onwards</p>
+            <ul class="hero-card-features">
+              <li>3 Bedrooms</li>
+              <li>2 Bathrooms</li>
+              <li>1 Covered Parking</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Property Filter -->
+    <section class="filter-bar">
+      <div class="container filter-inner">
+        <div class="filter-group">
+          <label for="filter-type">Property Type</label>
+          <select id="filter-type">
+            <option value="all">All</option>
+            <option value="apartment">Apartment</option>
+            <option value="villa">Villa</option>
+            <option value="plot">Plot</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <label for="filter-budget">Budget</label>
+          <select id="filter-budget">
+            <option value="all">Any</option>
+            <option value="low">Below ₹50 Lakh</option>
+            <option value="mid">₹50L - ₹1 Cr</option>
+            <option value="high">Above ₹1 C - ₹2 Cr</option>
+            <option value="high">Above ₹2 Cr</option>
+          </select>
+        </div>
+        <button class="btn-secondary" id="filter-reset">Reset Filters</button>
+      </div>
+    </section>
+
+    <!-- Properties Section -->
+    <section id="properties" class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Featured Properties</h2>
+          <p>Selected projects specially curated for you.</p>
+        </div>
+        <div class="property-grid" id="property-grid">
+          <!-- Property cards injected via HTML and filtered via JS -->
+
+          <article
+            class="property-card"
+            data-type="apartment"
+            data-budget="mid"
+          >
+            <div class="property-image">
+              <img
+                src="https://images.pexels.com/photos/259558/pexels-photo-259558.jpeg?auto=compress&cs=tinysrgb&w=1200"
+                alt="Apartment in Patna Bihar"
+              />
+              <span class="property-badge">For Sale</span>
+            </div>
+            <div class="property-body">
+              <h3>2 BHK Family Apartment</h3>
+              <p class="property-location">Boring Road, Patna, Bihar</p>
+              <p class="property-price">₹56 Lakh</p>
+              <ul class="property-meta">
+                <li>2 Bed</li>
+                <li>2 Bath</li>
+                <li>900 sq.ft</li>
+              </ul>
+              <button class="btn-small property-enquire">
+                Enquire Now
+              </button>
+            </div>
+          </article>
+
+          <article class="property-card" data-type="villa" data-budget="high">
+            <div class="property-image">
+              <img
+                src="https://images.pexels.com/photos/259588/pexels-photo-259588.jpeg?auto=compress&cs=tinysrgb&w=1200"
+                alt="Luxury villa in Bihar"
+              />
+              <span class="property-badge badge-premium">Premium</span>
+            </div>
+            <div class="property-body">
+              <h3>4 BHK Luxury Villa</h3>
+              <p class="property-location">Gola Road, Patna, Bihar</p>
+              <p class="property-price">₹1.35 Cr</p>
+              <ul class="property-meta">
+                <li>4 Bed</li>
+                <li>4 Bath</li>
+                <li>2800 sq.ft</li>
+              </ul>
+              <button class="btn-small property-enquire">
+                Enquire Now
+              </button>
+            </div>
+          </article>
+
+          <article class="property-card" data-type="plot" data-budget="low">
+            <div class="property-image">
+              <img
+                src="https://images.pexels.com/photos/1643383/pexels-photo-1643383.jpeg?auto=compress&cs=tinysrgb&w=1200"
+                alt="Residential plot"
+              />
+              <span class="property-badge">New Launch</span>
+            </div>
+            <div class="property-body">
+              <h3>Residential Plot</h3>
+              <p class="property-location">Danapur, Patna, Bihar</p>
+              <p class="property-price">₹35 Lakh</p>
+              <ul class="property-meta">
+                <li>1500 sq.ft</li>
+                <li>R-zone</li>
+                <li>Gated Community</li>
+              </ul>
+              <button class="btn-small property-enquire">
+                Enquire Now
+              </button>
+            </div>
+          </article>
+
+          <article
+            class="property-card"
+            data-type="apartment"
+            data-budget="high"
+          >
+            <div class="property-image">
+              <img
+                src="https://images.pexels.com/photos/323780/pexels-photo-323780.jpeg?auto=compress&cs=tinysrgb&w=1200"
+                alt="High rise apartment in Bihar"
+              />
+              <span class="property-badge">Ready to Move</span>
+            </div>
+            <div class="property-body">
+              <h3>3 BHK Skyline Apartment</h3>
+              <p class="property-location">Fraser Road, Patna, Bihar</p>
+              <p class="property-price">₹92 Lakh</p>
+              <ul class="property-meta">
+                <li>3 Bed</li>
+                <li>3 Bath</li>
+                <li>1450 sq.ft</li>
+              </ul>
+              <button class="btn-small property-enquire">
+                Enquire Now
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section section-alt">
+      <div class="container about-grid">
+        <div>
+          <h2>Why Choose JMD Homes?</h2>
+          <p>
+            Hum sirf property nahi, relationship banate hain. Local market
+            knowledge, verified projects aur honest guidance ke saath, hum aapko
+            best decision lene me help karte hain.
+          </p>
+          <ul class="about-list">
+            <li>Verified developers & legal-checked projects</li>
+            <li>End-to-end assistance: site visit se registry tak</li>
+            <li>Loan assistance with leading banks</li>
+            <li>No hidden charges, transparent dealing</li>
+          </ul>
+        </div>
+        <div class="about-highlights">
+          <div class="about-card">
+            <h3>Local Expertise</h3>
+            <p>Har area ka real price, future growth aur rental potential.</p>
+          </div>
+          <div class="about-card">
+            <h3>Personal Guidance</h3>
+            <p>Family requirement aur budget ke hisaab se curated options.</p>
+          </div>
+          <div class="about-card">
+            <h3>Hassle-free Process</h3>
+            <p>Documentation, loan, legal – sab ek hi jagah pe simplify.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+      <div class="container contact-grid">
+        <div>
+          <h2>Book a Free Consultation</h2>
+          <p>
+            Apni requirement share karein, hum aapko 24 ghante ke andar call
+            karke best options suggest karenge.
+          </p>
+          <div class="contact-details">
+            <p><strong>Phone:</strong> +91-9142164097 , +91-9334271589</p>
+            <p><strong>Email:</strong> kundanlalsahgal@gmail.com</p>
+            <p><strong>Office:</strong> Sanjay nagar, Patna, Bihar</p>
+          </div>
+        </div>
+        <form class="contact-form" id="contact-form">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Full Name</label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                placeholder="Enter your name"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input
+                type="tel"
+                id="phone"
+                name="phone"
+                placeholder="Enter your mobile"
+                required
+              />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="Enter your email"
+              />
+            </div>
+            <div class="form-group">
+              <label for="type">Looking For</label>
+              <select id="type" name="type">
+                <option value="buy">Buy</option>
+                <option value="rent">Rent</option>
+                <option value="invest">Invest</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="message">Requirement Details</label>
+            <textarea
+              id="message"
+              name="message"
+              rows="4"
+              placeholder="Location, budget, BHK, etc."
+            ></textarea>
+          </div>
+          <button type="submit" class="btn btn-full">Submit Request</button>
+          <p class="form-success" id="form-success" hidden>
+            Thank you! We will contact you shortly.
+          </p>
+        </form>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container footer-inner">
+        <p>© <span id="year"></span> JMD Homes. All rights reserved.</p>
+        <p>Designed with care for your dream home.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
+
